@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm mdjulfikarcodes</h1>
+<h1 align="center">Hi 👋, I'm Md Julfikar Ali</h1>
 <h3 align="center">Aspiring Web Developer | Learning JavaScript, TypeScript & React</h3>
 
 <h3 align="left">Connect with me:</h3>
