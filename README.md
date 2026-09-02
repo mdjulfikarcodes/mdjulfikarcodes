@@ -1,5 +1,9 @@
+![Md Julfikar Ali](./mdjulfikarcodes.png)
+
+
 <h1 align="center">Hi 👋, I'm Md Julfikar Ali</h1>
-<h3 align="center">Aspiring Web Developer | Learning JavaScript, TypeScript & React</h3>
+<h3 align="center">I’m Md Julfikar Ali, a CSE student currently building my foundation in web development with HTML, CSS, JavaScript & TypeScript.  
+I’m focused on learning React.js, building practical projects, and continuously improving my development skills. 🚀</h3>
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
