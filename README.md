@@ -38,7 +38,7 @@
 
 <div align="center">
 
-![GitHub contribution snake](https://raw.githubusercontent.com/mdjulfikarcodes/mdjulfikarcodes/output/github-snake-dark.svg)
+![GitHub contribution snake]
 
 </div>
 
@@ -64,10 +64,9 @@
 <div align="center">
 
 <a href="https://github.com/mdjulfikarcodes/creativo">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=mdjulfikarcodes&repo=creativo&theme=tokyonight&hide_border=true" alt="Creativo repository" />
+
 </a>
 <a href="https://github.com/mdjulfikarcodes/greenbasket">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=mdjulfikarcodes&repo=greenbasket&theme=tokyonight&hide_border=true" alt="GreenBasket repository" />
 </a>
 
 </div>
