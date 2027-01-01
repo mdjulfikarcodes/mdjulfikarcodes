@@ -1,6 +1,5 @@
 <div align="center">
 
-<img src="./mdjulfikarcodes.png" width="170" alt="Md Julfikar Ali" />
 
 # Md Julfikar Ali
 
